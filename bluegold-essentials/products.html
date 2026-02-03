@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <h1>Products</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="cart.html">Cart</a>
+  </nav>
+</header>
+
+<section class="products">
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1586201375761-83865001e31b">
+    <h3>Electric Kettle</h3>
+    <p>KES 3,500</p>
+    <button onclick="addToCart('Electric Kettle',3500)">Add to Cart</button>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1592924357228-91a4daadcfea">
+    <h3>Cookware Set</h3>
+    <p>KES 12,000</p>
+    <button onclick="addToCart('Cookware Set',12000)">Add to Cart</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
